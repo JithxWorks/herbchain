@@ -1,0 +1,6 @@
+{
+  "name": "HerbChain",
+  "description": "Evidence-backed digital passport and supply chain traceability platform for Ayurvedic herbs.",
+  "requestFramePermissions": ["camera", "geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
